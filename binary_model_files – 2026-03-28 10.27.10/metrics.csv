@@ -1,0 +1,19 @@
+,metric,value,precision,recall,f1-score,support
+0,fold_name,holdout,,,,
+1,note,Facial Lesion Dermoscopy – Xception Binary (Malignant vs Benign),,,,
+2,total_duration_sec,322,,,,
+3,total_duration_min,5,,,,
+4,val_acc,83.96226167678833,,,,
+5,val_loss,0.5146111249923706,,,,
+6,test_acc_eval,0.8644067645072937,,,,
+7,test_loss_eval,0.4999040365219116,,,,
+8,,,0.8551724137931035,0.9763779527559056,0.9117647058823529,127.0
+9,,,0.90625,0.58,0.7073170731707317,50.0
+10,,,0.864406779661017,0.864406779661017,0.864406779661017,0.864406779661017
+11,,,0.8807112068965517,0.7781889763779528,0.8095408895265424,177.0
+12,,,0.8696011104617184,0.864406779661017,0.8540111373197481,177.0
+13,binary_accuracy,0.864407,,,,
+14,binary_malignant_recall,0.580000,,,,
+15,binary_benign_recall,0.976378,,,,
+16,binary_malignant_precision,0.906250,,,,
+17,binary_malignant_f1,0.707317,,,,
